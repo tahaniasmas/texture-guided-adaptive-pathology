@@ -187,4 +187,3 @@ Respect the licenses and terms of use of all datasets and pretrained models.
 
 **Tahani Asma Sellam**
 
-Research Areas: Artificial Intelligence, Deep Learning, Computational Pathology and Adaptive Feature Fusion.
